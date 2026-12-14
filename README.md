@@ -1,6 +1,6 @@
 # Halo, saya Agus Supriadi
 
-**IoT & Automation Engineer (Junior)** · Yogyakarta, Indonesia
+**IoT & Automation Engineer** · Yogyakarta, Indonesia
 
 Saya belajar IoT secara otodidak sejak 2019 dan membangun mesin ATM Sampah berbasis IoT: dari kelistrikan, software mesin, website, server, sampai dashboard. Saat ini saya mencari posisi entry level di bidang IoT dan automation.
 
